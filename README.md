@@ -32,11 +32,17 @@ It was developed for the **Operating Systems Laboratory (ECOI2212)** course of t
 
 ## 📁 Estrutura de Arquivos / File Structure
 
-* `helloworld.c`: Implementação da *syscall* na base de código do kernel.
-* `Makefile`: Arquivo de configuração de compilação do módulo.
-* `hello.c`: Programa em C para o teste preliminar da *syscall*.
-* `main.cpp`: Aplicação final com manipulação avançada de sinais POSIX.
-* `Projeto_1_Iago_Vieira_Vilela.pdf`: Documentação completa, metodologia e relatório técnico do projeto.
+```text
+.
+├── helloworld/                            # Modificações do Kernelspace
+│   ├── helloworld.c                       # Implementação da syscall no kernel
+│   └── Makefile                           # Arquivo de compilação do módulo
+├── userspace/                             # Aplicações do Userspace
+│   ├── hello.c                            # Programa em C para o teste preliminar
+│   └── main.cpp                           # Aplicação final com sinais POSIX
+├── Projeto_1_Iago_Vieira_Vilela.pdf       # Relatório técnico e metodologia
+└── README.md                              # Este arquivo
+```
 
 ---
 Desenvolvido por [Iago Vieira Vilela](https://github.com/Iago-Vilela)
