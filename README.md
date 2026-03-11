@@ -45,4 +45,4 @@ It was developed for the **Operating Systems Laboratory (ECOI2212)** course of t
 ```
 
 ---
-Desenvolvido por [Iago Vieira Vilela](https://github.com/Iago-Vilela)
+Desenvolvido por [Iago Vieira Vilela](https://github.com/Iago-VVilela)
